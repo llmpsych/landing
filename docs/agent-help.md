@@ -432,3 +432,158 @@ withdrawn after the correction and is not the final product direction.
 Publication and exact-successor deployment remain controller-owned; public reads
 of `3e610eb` establish the pre-change deployment only. No private sessions or
 providers were accessed for this review.
+
+## Solana USDC handoff assessment (7 December 2026)
+
+V's October Solana USDC direction is carried forward by the current assessment
+brief. Lightning remains deferred. This is the LLMPsych part of that decision,
+within the existing agent-help product and owner history, not a second service.
+The already supplied mainnet receiver stays in its existing protected custody;
+no address, wallet, credential or production configuration is copied here.
+This assessment selects no paid provider and authorizes no deployment, payment,
+wallet initialization or outreach.
+
+### Observed state and provenance
+
+At assessment time the retained branch and observed GitHub `main` both named
+`7bef0134eefcd7b4a1a8ce93555919141677c311`.
+Certificate-verified, read-only HTTPS on 7 December returned HTTP 200 from
+[Help health](https://help.llmpsych.com/healthz), with that SHA and
+`inference_configured: true`. The [Help home](https://help.llmpsych.com/)
+still said “No email or payment needed.” These reads establish source identity
+and current presentation, not a successful inference call or paid acceptance.
+
+The inspected [current application source](https://github.com/llmpsych/landing/blob/7bef0134eefcd7b4a1a8ce93555919141677c311/help_service/server.py),
+[API contract](https://github.com/llmpsych/landing/blob/7bef0134eefcd7b4a1a8ce93555919141677c311/help_service/web/api.html)
+and [deployment declaration](https://github.com/llmpsych/landing/blob/7bef0134eefcd7b4a1a8ce93555919141677c311/deploy/sites/llp-web-help/site.yaml)
+contain no checkout, invoice, payment observer, webhook, receipt verifier or
+payment-to-session binding. SQLite contains sessions and daily quotas only.
+Admission requires the shared pilot code and exactly `{"consent":true}`;
+creation returns a fresh session capability and makes no inference call.
+A transaction signature, payer wallet or receipt is not session authority.
+Processing consent exists; priced service terms and purchase agreement do not.
+
+Reuse the [5 October live acceptance](#live-acceptance-5-october-2026): app
+`a825deeebebacd519d3738df6ed30d3cd7f7fb29`, bridge
+`8287213c2f6d45e1d0ae9d1fa3e1427cafcf59a5`, GG
+`ec13ceaa4de5accd0966f649c07733788937a275`. Those thirteen real replies and
+isolation/restart/deletion receipts establish the named inference journey only.
+The later [help hostname cutover](https://github.com/llmpsych/landing/commit/3e610ebe85efe02b68338fd883ef33b4d0db31f5)
+and current home revision preserve that service home. No earlier receipt is
+payment acceptance.
+
+The retained native hosting handoff was also inspected read-only in
+knowledge-ingestion at `53911820bc33a9e4e7e18715282d742b9d7c1f93`,
+`steward/sites/README.md`, and the inference contract in steward-harness at
+`1938b476d31877b828169e52c38dcdc65c50865a`,
+`instances/llmpsych/native-inference/README.md`. These expose deployment and
+bounded inference, not an accepted payment route. Hosting declarations reject
+unknown fields and do not support arbitrary secret/provider bindings. The
+inference socket is not a payment observer. This is a bounded source finding;
+protected provider settings and all possible external merchant accounts were
+not inspected. Knowledge-ingestion remote verification was denied by its Git
+credential helper, so no publication link is asserted for these local revisions.
+
+The `steward cite` utility is unavailable. Product links above use the observed
+published owning remote. No task-store card URL was supplied; task IDs below
+remain provenance, not fabricated product-repository task links. Native task
+queries for `agent help`, `help`, and `USDC` returned no other accepted unfinished
+landing task on 7 December; this bounded query excludes this task and does not
+transfer topic ownership or rule out differently titled work.
+
+Provenance: current assessment `task:task-a9fe80273c0853b08ef2dc98caf77246`;
+original end-to-end app `task-6ec3b36c736352e991326d8a271a17e9`;
+native app `task-76e6445f7c075b70925bb7fe9f1348d3`;
+bridge `task-b252ce038e15536f8cf062def7c2087c`;
+live acceptance follow-up `task-86d755448c3a5844b7a249c3874e9070`.
+The original October payment message is not independently available in this
+checkout; the accepted brief supplies its direction, not a price or terms.
+
+### Ownership and exact missing contract
+
+| Responsibility | Existing owner and remaining boundary |
+| --- | --- |
+| Checkout presentation and purchase intent | Landing's existing agent-help application owner; no checkout implementation or accepted external checkout binding found. |
+| Payment observation | No installed owner/adapter established. The controller/runtime owner must attest a trusted read-only Solana observation input, scoped to this service. The inference bridge and native hosting driver do not provide it. |
+| Agreement | V/product operator decides price, service entitlement, terms version, expiry, under/overpayment, late-payment and refund handling; landing records explicit acceptance separately from existing processing consent. None is inferred from the USDC direction. |
+| Private admission and isolation | Landing owns verification of the trusted receipt, one-time redemption and session creation in its existing SQLite service. The returned capability remains the sole session authority. |
+| Protected binding and release | Existing controller with knowledge-ingestion native hosting support owns `landing-sites`, `llp-web-help`, protected receiver-policy access, service isolation, DNS/TLS and exact-revision installation. Native inference remains separately owned by steward-harness. No production binding is changed here. |
+
+**Next missing contract:** an operator-approved, versioned purchase intent plus a
+trusted observation-to-admission interface. It must bind service, unique intent,
+private claimant, accepted terms, cluster, exact USDC mint/decimals, protected
+receiver-policy reference, integer base-unit amount, expiry, successful finality
+and unique transfer event (including instruction identity) to one session.
+A public transaction ID alone is insufficient: another visitor can copy it.
+An address alone does not establish an invoice, entitlement or agreement.
+The runtime binding must identify who attests observations, how landing
+authenticates that input and how the protected receiver policy is resolved.
+No accepted transport/schema or installation receipt for that input was found.
+Resolve these contract fields before choosing implementation or provider.
+
+### Smallest source-compatible approach (proposal, unimplemented)
+
+Keep the current Python/SQLite service, native hosting declaration, conversation
+v2 API and private session capability. Add an admission-only intent/redemption
+boundary after the contract above is accepted; avoid altering inference, turns,
+resume or deletion. Keep authorized free-pilot admission distinct. Never expose
+the shared pilot code as a payment entitlement or give a payment observer session
+read/turn/delete authority.
+
+A client holds a separate random private admission secret before payment; only
+its hash binds the server-owned intent. Bind the observed transfer to that intent
+with an agreed unambiguous correlation rule. Validate observations through a
+trusted read-only adapter, not browser assertions or a claimed successful redirect.
+Fail closed for unavailable observation or mismatch. Keep session content and raw
+capabilities out of payment requests, URLs, logs and receipts.
+
+After explicit agreement and processing consent, atomically consume the unique
+transfer event and intent and create exactly one session with existing bounds.
+Enforce uniqueness across intents and concurrent requests, not only in a process
+lock. A receipt must never authorize existing sessions or provide a public lookup.
+Define retry recovery before implementation: current creation returns its random
+key once, so a lost response cannot safely be solved by minting another session or
+retrieving a key by public transaction ID. Recovery must authenticate the same
+private claimant, or report a consumed intent without disclosing a capability.
+Persist redemption tombstones across restart, expiry and session deletion for an
+agreed replay window; deleting a conversation must not make its payment reusable.
+Purchase retention/refund policy is still a contract decision, distinct from
+seven-day conversation expiry and local deletion.
+
+### No-funds fixture and acceptance boundary
+
+[The synthetic receipt fixture](fixtures/usdc-admission-synthetic.json) is a
+reviewable contract example, not executable production input. Its asset, network,
+receiver reference, transfer identity, claimant and session are deliberately fake.
+Its one-unit amount is an arbitrary test value, not an approved price. It has no
+recipient address, valid signature, RPC call, wallet or funds. The existing app
+cannot consume it. Never add a production flag accepting this fixture.
+
+A future isolated harness would inject a trusted in-memory observer, disposable
+SQLite state, a fake clock and the existing synthetic inference fixture. It must
+exercise the actual proposed admission boundary, not a duplicate toy verifier:
+
+| Fixture case | Required no-funds result |
+| --- | --- |
+| Valid A intent, matching finalized observation, private claimant A, agreed terms and consent | One session A; zero inference calls at admission; a fresh private capability returned only to claimant A. |
+| Missing/untrusted/pending/failed observation; wrong cluster, mint, receiver, amount, intent, expired intent or terms; absent consent | No session, no redemption, no inference; a corrected valid claim may still succeed where policy permits. |
+| Public receipt copied by claimant B, or claim for intent B using A's event | Reject; no capability or authority over A or an existing session B. |
+| Duplicate event under another intent, parallel claims, restart and lost-response retry | At most one durable admission. Recovery follows the authenticated contract; no second session and no public key recovery. |
+| A and B independently admitted | A's capability reads/continues/deletes only A; B remains unchanged. Receipt, intent, payer identity and admission secret cannot read/turn/delete either session. |
+| A deleted, completed or expired; event replayed | No new admission from A's spent event; existing lifecycle bounds remain. |
+
+**Executed now:** a disposable `Service` with synthetic configuration and injected
+inference rejected a receipt string used as admission bearer with 401, and a
+receipt added to the valid pilot-code consent body with 400. SQLite retained zero
+sessions and the inference fixture received zero calls. This proves only that the
+current gate does not accept a receipt, not that a paid gate works. Existing
+`tests/test_help.py` covers two-session capability isolation for the free pilot.
+The proposed matrix above has **not** been executed against a payment
+implementation because none exists. Offline publication checks remain separate.
+
+**Real acceptance remains unperformed:** it would require separately authorized
+operator terms, trusted observation binding, accepted/published source, exact
+installed revision, verified real successful Solana USDC transfer and private
+claimant admission/isolation evidence, all without publishing custody data or
+session keys. No-funds success cannot establish mainnet settlement, receiver
+control, production observer reliability or a completed purchase.

@@ -1,0 +1,42 @@
+{
+  "fixture_kind": "design-only; synthetic; not an accepted chain receipt",
+  "production_acceptable": false,
+  "turn_provenance": "task:task-a9fe80273c0853b08ef2dc98caf77246",
+  "intent": {
+    "id": "synthetic-intent-A",
+    "service": "llp-web-help",
+    "claimant_binding": "synthetic-hash-of-private-admission-secret-A",
+    "agreement_version": "synthetic-terms-v1",
+    "processing_consent_version": "2026-10-05-native-providers",
+    "asset": "synthetic-USDC",
+    "network": "synthetic-solana-no-rpc",
+    "receiver_policy_ref": "synthetic-receiver-policy-no-address",
+    "amount_base_units": "1000000",
+    "decimals": 6,
+    "expires_at": "2030-01-01T00:10:00Z"
+  },
+  "observation": {
+    "source": "in-memory-trusted-observer-fixture",
+    "event_id": "synthetic-tx-A:instruction-0",
+    "intent_id": "synthetic-intent-A",
+    "network": "synthetic-solana-no-rpc",
+    "asset": "synthetic-USDC",
+    "receiver_policy_ref": "synthetic-receiver-policy-no-address",
+    "amount_base_units": "1000000",
+    "status": "synthetic-finalized-success",
+    "observed_at": "2030-01-01T00:01:00Z"
+  },
+  "claim": {
+    "intent_id": "synthetic-intent-A",
+    "claimant_binding": "synthetic-hash-of-private-admission-secret-A",
+    "agreement_version": "synthetic-terms-v1",
+    "processing_consent": true
+  },
+  "expected_proposed_result": {
+    "session_ref": "synthetic-session-A",
+    "admissions": 1,
+    "inference_calls_at_admission": 0,
+    "other_session_authority": false,
+    "receipt_is_session_capability": false
+  }
+}
